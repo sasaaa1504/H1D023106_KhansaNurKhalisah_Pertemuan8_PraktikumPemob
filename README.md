@@ -21,7 +21,6 @@
 - Hello World
 <img src="https://github.com/sasaaa1504/H1D023106_KhansaNurKhalisah_Pertemuan8_PraktikumPemob/blob/main/docs/hello.png" alt="hello" width="300px">
 
-Aplikasi Flutter untuk menampilkan data mahasiswa dengan perhitungan umur otomatis.
 
 ## Fitur Aplikasi
 
